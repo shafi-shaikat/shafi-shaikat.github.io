@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Shafiqul Haque Shaikat | Lead Engineer</title>
+<meta name="description" content="Lead Engineer in Kuala Lumpur. Backend architecture, authentication, integration middleware and high-traffic systems in Go, Java and Node.js on AWS and Kubernetes.">
+<meta property="og:title" content="Md Shafiqul Haque Shaikat | Lead Engineer">
+<meta property="og:description" content="Backend architecture, authentication, integration middleware and high-traffic systems.">
+<meta property="og:image" content="https://shafi-shaikat.github.io/og.png">
+<meta property="og:url" content="https://shafi-shaikat.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#faf9f6;--fg:#1b1c1e;--muted:#5f6368;--line:#e3e1dc;--card:#ffffff;--accent:#0b6e4f;--accent-soft:#e3f1ec;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+}
+[data-theme="dark"]{--bg:#121315;--fg:#e9e8e4;--muted:#a3a6ab;--line:#2a2c30;--card:#1a1c1f;--accent:#4cc79a;--accent-soft:#16302a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121315;--fg:#e9e8e4;--muted:#a3a6ab;--line:#2a2c30;--card:#1a1c1f;--accent:#4cc79a;--accent-soft:#16302a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.right{display:flex;align-items:center}
+.brand{font-weight:650;letter-spacing:-.01em;color:var(--fg)}
+nav a{color:var(--muted);margin-left:18px;font-size:14px}nav a:hover{color:var(--fg);text-decoration:none}
+#theme{margin-left:18px;background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:13px}
+.hero{padding:88px 0 56px}
+.eyebrow{font:500 13px/1 var(--mono);color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-.025em;margin:14px 0 18px;font-weight:700}
+.lede{font-size:19px;color:var(--muted);max-width:680px;margin:0 0 28px}
+.cta a{display:inline-block;margin:0 10px 10px 0;padding:10px 16px;border-radius:10px;border:1px solid var(--line);color:var(--fg);font-size:15px}
+.cta a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.cta a:hover{text-decoration:none;border-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:40px}
+.stat{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px 18px}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;letter-spacing:-.02em;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.case{border:1px solid var(--line);background:var(--card);border-radius:16px;margin-bottom:18px;overflow:hidden}
+.case summary{list-style:none;cursor:pointer;padding:22px 24px;display:flex;gap:16px;align-items:flex-start}
+.case summary::-webkit-details-marker{display:none}
+.case .tag{font:500 12px/1 var(--mono);color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:6px 8px;white-space:nowrap;margin-top:3px}
+.case h3{margin:0 0 4px;font-size:19px;letter-spacing:-.01em}
+.case .meta{color:var(--muted);font-size:14px;margin:0}
+.case .chev{margin-left:auto;color:var(--muted);transition:transform .2s}
+.case[open] .chev{transform:rotate(90deg)}
+.case .body{padding:0 24px 24px}
+.diagram{border:1px dashed var(--line);border-radius:12px;padding:12px;margin:4px 0 18px;overflow-x:auto}
+.diagram svg{display:block;min-width:620px;width:100%;height:auto}
+.diagram text{fill:var(--fg);font:13px var(--sans)}
+.diagram .small{fill:var(--muted);font-size:11px}
+.diagram rect{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.diagram rect.hl{fill:var(--accent-soft);stroke:var(--accent)}
+.diagram path,.diagram line{stroke:var(--muted);stroke-width:1.5;fill:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.cols h4{margin:0 0 6px;font-size:13px;font:600 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.cols ul{margin:0;padding-left:18px}.cols li{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{font:12px/1 var(--mono);border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.timeline li:last-child{border-bottom:0}
+.when{color:var(--muted);font:13px/1.6 var(--mono)}
+.timeline b{font-size:16px}.timeline p{margin:4px 0 0;color:var(--muted)}
+.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.press a{display:block;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px;color:var(--fg)}
+.press a:hover{border-color:var(--accent);text-decoration:none}
+.press small{display:block;color:var(--muted);margin-top:6px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.skills div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
+.skills h4{margin:0 0 8px;font-size:15px}.skills p{margin:0;color:var(--muted);font-size:15px}
+
+.name{font-size:15px;font-weight:600;margin:10px 0 0;color:var(--fg)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.filters button,.chip{font:12px/1 var(--mono);border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:var(--muted);background:transparent;cursor:pointer}
+.filters button[aria-pressed="true"],.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip:hover,.filters button:hover{border-color:var(--accent);color:var(--fg)}
+.chip.active:hover{color:#fff}
+.case.hidden{display:none}
+.case.match{border-color:var(--accent)}
+.hint{color:var(--muted);font-size:12px;margin:-10px 0 14px}
+.diagram .node{cursor:help;outline:none}
+.diagram .node rect{transition:fill .15s,stroke .15s}
+.diagram .node:hover rect,.diagram .node:focus rect{stroke:var(--accent);fill:var(--accent-soft)}
+#tip{position:fixed;z-index:20;pointer-events:none;background:var(--fg);color:var(--bg);font-size:12px;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .12s;max-width:240px}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.skillgrid>div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
+.skillgrid h4{margin:0 0 4px;font-size:15px}
+#filterNote{color:var(--muted);font-size:14px;margin:-8px 0 16px;min-height:20px}
+#filterNote button{background:none;border:0;color:var(--accent);cursor:pointer;font-size:14px;padding:0}
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:30}
+.copy{cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:640px){nav a:not(.keep){display:none}.timeline li{grid-template-columns:1fr;gap:2px}.case summary{flex-wrap:wrap;padding:18px}.case summary>div{flex:1 1 100%;order:2}.case .tag{order:1}.case .chev{order:1}.case .body{padding:0 18px 18px}.hero{padding:56px 0 40px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Shafi Shaikat</a>
+  <div class="right"><nav><a href="#work">Case studies</a><a href="#experience">Experience</a><a href="#press">Press</a><a href="#skills">Skills</a><a class="keep" href="#contact">Contact</a></nav><button id="theme" aria-label="Toggle colour theme">Theme</button></div>
+</div></header>
+
+<main class="wrap" id="top">
+<section class="hero" style="border-top:0">
+  <div class="eyebrow">Lead Engineer · Kuala Lumpur</div>
+  <p class="name">Md Shafiqul Haque Shaikat</p>
+  <h1>I design and run the backend systems that have to stay up.</h1>
+  <p class="lede">10+ years building authentication layers, integration middleware, notification platforms and high-traffic aggregators in Go, Java and Node.js on AWS and Kubernetes. Currently Lead Engineer at Aleph Labs Malaysia.</p>
+  <div class="cta">
+    <a class="primary" href="mailto:shafi.shaikat@gmail.com?subject=CV%20request">Request CV</a>
+    <a href="https://www.linkedin.com/in/shafishaikat">LinkedIn</a>
+    <a href="https://github.com/shafi-shaikat">GitHub</a>
+    <a href="mailto:shafi.shaikat@gmail.com">Email</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b data-count="5">5</b><span>telco sales channels integrated, 3 go-lives</span></div>
+    <div class="stat"><b data-count="10" data-suffix="M+">10M+</b><span>daily requests on a Go aggregator</span></div>
+    <div class="stat"><b data-count="9" data-suffix="x">9x</b><span>search effectiveness, 40% revenue growth</span></div>
+    <div class="stat"><b data-count="1000" data-suffix="+">1,000+</b><span>production tickets resolved since 2025</span></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Case studies</h2>
+  <p class="sub">Eight projects across trading, telecom, travel, data and privacy. Client work is anonymised and shown as high-level designs only, without internal names, endpoints or code.</p>
+  <div class="filters" role="group" aria-label="Filter case studies">
+    <button data-filter="all" aria-pressed="true">All</button><button data-filter="fintech">Trading</button><button data-filter="telecom">Telecom</button><button data-filter="travel">Travel</button><button data-filter="security">Security and privacy</button><button data-filter="data">Data</button>
+  </div>
+  <p id="filterNote" aria-live="polite"></p>
+<details class="case" id="trading-mobile" data-domain="fintech security" data-tech="node.js nestjs typescript kubernetes valkey fcm jenkins sonarqube veracode jmeter" open>
+<summary><span class="tag">Trading</span><div><h3>Mobile middleware, authentication and push notifications</h3><p class="meta">Trading company mobile app · Lead Engineer, Aleph Labs · 2025 to present</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 190" role="img" aria-label="Mobile app to API gateway to middleware to backend services, with a push notification service sending through Firebase Cloud Messaging">
+        <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs>
+        <rect x="10" y="30" width="120" height="50" rx="10"/><text x="70" y="60" text-anchor="middle">Mobile app</text>
+        <rect x="170" y="30" width="120" height="50" rx="10"/><text x="230" y="60" text-anchor="middle">API gateway</text>
+        <rect class="hl" x="330" y="18" width="190" height="74" rx="10"/><text x="425" y="46" text-anchor="middle">Auth middleware</text><text class="small" x="425" y="66" text-anchor="middle">sessions · tokens · app checks</text><text class="small" x="425" y="81" text-anchor="middle">Redis/Valkey cache</text>
+        <rect x="560" y="30" width="190" height="50" rx="10"/><text x="655" y="60" text-anchor="middle">Backend services</text>
+        <line x1="130" y1="55" x2="168" y2="55" marker-end="url(#a)"/><line x1="290" y1="55" x2="328" y2="55" marker-end="url(#a)"/><line x1="520" y1="55" x2="558" y2="55" marker-end="url(#a)"/>
+        <rect x="560" y="122" width="190" height="50" rx="10"/><text x="655" y="152" text-anchor="middle">Internal callers</text>
+        <rect class="hl" x="330" y="112" width="190" height="70" rx="10"/><text x="425" y="140" text-anchor="middle">Push notification service</text><text class="small" x="425" y="160" text-anchor="middle">JWT · rate limits · dedup</text>
+        <rect x="170" y="122" width="120" height="50" rx="10"/><text x="230" y="152" text-anchor="middle">FCM</text>
+        <line x1="558" y1="147" x2="522" y2="147" marker-end="url(#a)"/><line x1="328" y1="147" x2="292" y2="147" marker-end="url(#a)"/><path d="M170 147 H70 V82" marker-end="url(#a)"/>
+      </svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>A trading company's investing app needed one secure entry point for mobile traffic, strict session control across web and mobile, and reliable, targeted notifications for news and price alerts.</p></div><div><h4>Decisions</h4><ul><li>Middleware as the single auth and integration layer, with session state cached in Redis/Valkey</li><li>App Check and reCAPTCHA against bots and abuse</li><li>One active session per user; biometric login via rotating refresh tokens and 5-minute access tokens</li><li>Push service split into targeted, broadcast and price-alert endpoints, with service-to-service JWT rolled out in stages</li><li>Batched fan-out with pacing and 24-hour deduplication, so retries and redeploys never double-send</li></ul></div><div><h4>Outcome</h4><ul><li>Runs on Kubernetes with HPA autoscaling</li><li>SonarQube, Veracode and container-scan findings cleared</li><li>Unit test coverage raised to 60%+</li><li>Pushes target internal user IDs, not email addresses</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="node.js">Node.js</button><button class="chip" data-tech="nestjs">NestJS</button><button class="chip" data-tech="typescript">TypeScript</button><button class="chip" data-tech="kubernetes">Kubernetes</button><button class="chip" data-tech="valkey">Valkey</button><button class="chip" data-tech="fcm">FCM</button><button class="chip" data-tech="jenkins">Jenkins</button><button class="chip" data-tech="sonarqube">SonarQube</button><button class="chip" data-tech="veracode">Veracode</button><button class="chip" data-tech="jmeter">JMeter</button></div></div></details>
+<details class="case" id="telco-integration" data-domain="telecom integration" data-tech="solution architecture integration sap s/4hana middleware cutover planning">
+<summary><span class="tag">Telecom</span><div><h3>IT consolidation across five sales and dealer channels</h3><p class="meta">Telco IT consolidation programme · Solution Architect and Tech Lead, Aleph Labs</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 200" role="img" aria-label="Five channels connect through middleware layers to dealer management, dealer wallet and SAP S/4HANA">
+        <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs>
+        <g><rect x="10" y="8" width="130" height="32" rx="8"/><text x="75" y="29" text-anchor="middle">Channel A</text>
+        <rect x="10" y="46" width="130" height="32" rx="8"/><text x="75" y="67" text-anchor="middle">Channel B</text>
+        <rect x="10" y="84" width="130" height="32" rx="8"/><text x="75" y="105" text-anchor="middle">Channel C</text>
+        <rect x="10" y="122" width="130" height="32" rx="8"/><text x="75" y="143" text-anchor="middle">Channel D</text>
+        <rect x="10" y="160" width="130" height="32" rx="8"/><text x="75" y="181" text-anchor="middle">Channel E</text></g>
+        <rect class="hl" x="270" y="60" width="200" height="80" rx="10"/><text x="370" y="96" text-anchor="middle">Middleware layers</text><text class="small" x="370" y="116" text-anchor="middle">integration · orchestration</text>
+        <path d="M140 24 C210 24 210 90 268 90" marker-end="url(#b)"/><path d="M140 62 C200 62 220 95 268 95"/><path d="M140 100 H268"/><path d="M140 138 C200 138 220 105 268 105"/><path d="M140 176 C210 176 210 110 268 110"/>
+        <rect x="600" y="20" width="150" height="40" rx="8"/><text x="675" y="45" text-anchor="middle">Dealer mgmt</text>
+        <rect x="600" y="80" width="150" height="40" rx="8"/><text x="675" y="105" text-anchor="middle">Dealer Wallet</text>
+        <rect x="600" y="140" width="150" height="40" rx="8"/><text x="675" y="165" text-anchor="middle">SAP S/4HANA</text>
+        <path d="M470 90 C540 90 540 40 598 40" marker-end="url(#b)"/><path d="M470 100 H598" marker-end="url(#b)"/><path d="M470 110 C540 110 540 160 598 160" marker-end="url(#b)"/>
+      </svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>A telco needed multiple systems, middlewares, CRMs and channels unified into one ecosystem without disrupting sales and dealer operations.</p></div><div><h4>My role</h4><ul><li>Solution Architect and Tech Lead across five sales and dealer channels</li><li>Integrated the channels with a new dealer management system, a dealer wallet and SAP S/4HANA through multiple middleware layers</li><li>Coordinated upstream and downstream teams across the ecosystem</li></ul></div><div><h4>Outcome</h4><ul><li>Three go-lives delivered: dealer management, dealer wallet and SAP S/4HANA</li><li>Dry runs, mock runs and overnight production cutovers led with five channel teams and QA</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="solution architecture">Solution architecture</button><button class="chip" data-tech="integration">Integration</button><button class="chip" data-tech="sap s/4hana">SAP S/4HANA</button><button class="chip" data-tech="middleware">Middleware</button><button class="chip" data-tech="cutover planning">Cutover planning</button></div></div></details>
+<details class="case" id="telco-sme" data-domain="telecom ecommerce" data-tech="magento webflow node.js express.js aws fargate">
+<summary><span class="tag">Telecom</span><div><h3>SME e-commerce platform on AWS</h3><p class="meta">Telco SME platform · Aleph Labs</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 104" role="img" aria-label="Webflow to Magento to Express middleware to Backend services"><defs><marker id="m9377" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs><g class="node" tabindex="0"><title>Public-facing site</title><rect x="10" y="20" width="160" height="64" rx="10"/><text x="90" y="48" text-anchor="middle">Webflow</text><text class="small" x="90" y="67" text-anchor="middle">marketing site</text></g><line x1="170" y1="52" x2="202" y2="52" marker-end="url(#m9377)"/><g class="node" tabindex="0"><title>E-commerce platform on EC2</title><rect x="204" y="20" width="160" height="64" rx="10"/><text x="283" y="48" text-anchor="middle">Magento</text><text class="small" x="283" y="67" text-anchor="middle">AWS EC2</text></g><line x1="363" y1="52" x2="395" y2="52" marker-end="url(#m9377)"/><g class="node" tabindex="0"><title>Integration middleware running on Fargate containers</title><rect class="hl" x="397" y="20" width="160" height="64" rx="10"/><text x="477" y="48" text-anchor="middle">Express middleware</text><text class="small" x="477" y="67" text-anchor="middle">Node.js · AWS Fargate</text></g><line x1="556" y1="52" x2="588" y2="52" marker-end="url(#m9377)"/><g class="node" tabindex="0"><title>Downstream systems the middleware connects to</title><rect x="590" y="20" width="160" height="64" rx="10"/><text x="670" y="48" text-anchor="middle">Backend services</text><text class="small" x="670" y="67" text-anchor="middle">integrations</text></g></svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>A telco's SME customers needed a working digital storefront, with an integration layer between the e-commerce platform and backend systems.</p></div><div><h4>Decisions</h4><ul><li>Magento on AWS EC2 for the store, Webflow for the public site</li><li>Node.js (Express) middleware on AWS Fargate for integrations</li></ul></div><div><h4>Outcome</h4><ul><li>Delivered and supported production and UAT operations</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="magento">Magento</button><button class="chip" data-tech="webflow">Webflow</button><button class="chip" data-tech="node.js">Node.js</button><button class="chip" data-tech="express.js">Express.js</button><button class="chip" data-tech="aws">AWS</button><button class="chip" data-tech="fargate">Fargate</button></div></div></details>
+<details class="case" id="data-pipeline" data-domain="data" data-tech="data pipelines batch processing validation reconciliation">
+<summary><span class="tag">Data</span><div><h3>Enterprise ingestion and validation pipeline</h3><p class="meta">Financial institution data pipeline · Aleph Labs</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 104" role="img" aria-label="Source data to Ingestion to Validation to Reconciliation to Target"><defs><marker id="m583" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs><g class="node" tabindex="0"><title>Incoming records</title><rect x="10" y="20" width="121" height="64" rx="10"/><text x="70" y="48" text-anchor="middle">Source data</text><text class="small" x="70" y="67" text-anchor="middle">batches</text></g><line x1="131" y1="52" x2="163" y2="52" marker-end="url(#m583)"/><g class="node" tabindex="0"><title>Records loaded in batches</title><rect class="hl" x="165" y="20" width="121" height="64" rx="10"/><text x="225" y="48" text-anchor="middle">Ingestion</text><text class="small" x="225" y="67" text-anchor="middle">batching</text></g><line x1="286" y1="52" x2="318" y2="52" marker-end="url(#m583)"/><g class="node" tabindex="0"><title>Each record validated; failures retried</title><rect class="hl" x="320" y="20" width="121" height="64" rx="10"/><text x="380" y="48" text-anchor="middle">Validation</text><text class="small" x="380" y="67" text-anchor="middle">rules · retries</text></g><line x1="440" y1="52" x2="472" y2="52" marker-end="url(#m583)"/><g class="node" tabindex="0"><title>Totals reconciled, every step audited</title><rect class="hl" x="474" y="20" width="121" height="64" rx="10"/><text x="535" y="48" text-anchor="middle">Reconciliation</text><text class="small" x="535" y="67" text-anchor="middle">audit trail</text></g><line x1="595" y1="52" x2="627" y2="52" marker-end="url(#m583)"/><g class="node" tabindex="0"><title>Clean data delivered</title><rect x="629" y="20" width="121" height="64" rx="10"/><text x="690" y="48" text-anchor="middle">Target</text><text class="small" x="690" y="67" text-anchor="middle">11M+ records</text></g></svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>A large-scale data load had to be complete, correct and provable: no silent drops, and a trail auditors could follow.</p></div><div><h4>Decisions</h4><ul><li>Batching to keep loads predictable</li><li>Validation with retry logic for transient failures</li><li>Reconciliation and full audit controls at each stage</li></ul></div><div><h4>Outcome</h4><ul><li>11M+ records processed</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="data pipelines">Data pipelines</button><button class="chip" data-tech="batch processing">Batch processing</button><button class="chip" data-tech="validation">Validation</button><button class="chip" data-tech="reconciliation">Reconciliation</button></div></div></details>
+<details class="case" id="shohoz" data-domain="travel" data-tech="go java redis rabbitmq mysql aws">
+<summary><span class="tag">Travel</span><div><h3>Flight aggregator and rule engine at 10M+ daily requests</h3><p class="meta">Shohoz Air · Senior Software Engineer, Shohoz Group · 2024 to 2025</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 150" role="img" aria-label="Provider APIs feed an aggregator, a rule engine filters and ranks, results go to search">
+        <defs><marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs>
+        <rect x="10" y="20" width="140" height="32" rx="8"/><text x="80" y="41" text-anchor="middle">Provider A</text>
+        <rect x="10" y="59" width="140" height="32" rx="8"/><text x="80" y="80" text-anchor="middle">Provider B</text>
+        <rect x="10" y="98" width="140" height="32" rx="8"/><text x="80" y="119" text-anchor="middle">Provider N</text>
+        <rect class="hl" x="220" y="45" width="150" height="60" rx="10"/><text x="295" y="73" text-anchor="middle">Aggregator (Go)</text><text class="small" x="295" y="92" text-anchor="middle">fan-out · normalise</text>
+        <rect class="hl" x="430" y="45" width="150" height="60" rx="10"/><text x="505" y="73" text-anchor="middle">Rule engine</text><text class="small" x="505" y="92" text-anchor="middle">filter · rank · config-driven</text>
+        <rect x="640" y="55" width="110" height="40" rx="8"/><text x="695" y="80" text-anchor="middle">Search</text>
+        <path d="M150 36 C190 36 190 70 218 70" marker-end="url(#c)"/><path d="M150 75 H218" marker-end="url(#c)"/><path d="M150 114 C190 114 190 80 218 80" marker-end="url(#c)"/>
+        <line x1="370" y1="75" x2="428" y2="75" marker-end="url(#c)"/><line x1="580" y1="75" x2="638" y2="75" marker-end="url(#c)"/>
+      </svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>Adding flight providers meant code changes for every new rule, and search quality varied by provider.</p></div><div><h4>Decisions</h4><ul><li>Configuration-driven aggregator in Go for multi-provider inventory</li><li>Custom rule engine for candidate generation, filtering and ranked delivery</li><li>Performance profiling and tuning under production load</li></ul></div><div><h4>Outcome</h4><ul><li>10M+ daily requests</li><li>9x search effectiveness</li><li>40% revenue growth from expanded provider integrations</li><li>Team of 3 engineers</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="go">Go</button><button class="chip" data-tech="java">Java</button><button class="chip" data-tech="redis">Redis</button><button class="chip" data-tech="rabbitmq">RabbitMQ</button><button class="chip" data-tech="mysql">MySQL</button><button class="chip" data-tech="aws">AWS</button></div></div></details>
+<details class="case" id="sme" data-domain="security" data-tech="go ember.js pgp desktop apps">
+<summary><span class="tag">Privacy</span><div><h3>SecureMyEmail: end-to-end encrypted email, built end to end</h3><p class="meta">WiTopia · Senior Software Engineer, Evatix · 2020 to 2024</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 104" role="img" aria-label="Apps to Go backend to Your mailbox"><defs><marker id="m2899" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs><g class="node" tabindex="0"><title>Native desktop apps and a browser frontend</title><rect x="10" y="20" width="224" height="64" rx="10"/><text x="122" y="48" text-anchor="middle">Apps</text><text class="small" x="122" y="67" text-anchor="middle">Windows · macOS · Ember.js web</text></g><line x1="234" y1="52" x2="266" y2="52" marker-end="url(#m2899)"/><g class="node" tabindex="0"><title>Service backend written in Go</title><rect class="hl" x="268" y="20" width="224" height="64" rx="10"/><text x="380" y="48" text-anchor="middle">Go backend</text><text class="small" x="380" y="67" text-anchor="middle">APIs</text></g><line x1="492" y1="52" x2="524" y2="52" marker-end="url(#m2899)"/><g class="node" tabindex="0"><title>Works with the email account you already have, including Yahoo</title><rect x="526" y="20" width="224" height="64" rx="10"/><text x="638" y="48" text-anchor="middle">Your mailbox</text><text class="small" x="638" y="67" text-anchor="middle">Gmail · Outlook · IMAP</text></g></svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>PGP encryption is strong but painful: users have to manage keys and often switch providers. The goal was private email on the account people already use.</p></div><div><h4>Decisions</h4><ul><li>PGP-based end-to-end encryption with no key management for users</li><li>Works with existing Gmail, Yahoo, Outlook and IMAP accounts</li><li>Go backend, Ember.js frontend, Windows and macOS desktop apps</li></ul></div><div><h4>Outcome</h4><ul><li>Featured by Fast Company and TechRadar</li><li>Listed in PCMag's Best Email Encryption Services (2025, 2026)</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="go">Go</button><button class="chip" data-tech="ember.js">Ember.js</button><button class="chip" data-tech="pgp">PGP</button><button class="chip" data-tech="desktop apps">Desktop apps</button></div></div></details>
+<details class="case" id="vpn" data-domain="security" data-tech="swift macos ios">
+<summary><span class="tag">Privacy</span><div><h3>personalVPN apps for macOS and iOS</h3><p class="meta">WiTopia · Evatix</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 104" role="img" aria-label="macOS app to iOS app to VPN service"><defs><marker id="m3312" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs><g class="node" tabindex="0"><title>Desktop client I built</title><rect class="hl" x="10" y="20" width="224" height="64" rx="10"/><text x="122" y="48" text-anchor="middle">macOS app</text><text class="small" x="122" y="67" text-anchor="middle">Swift</text></g><line x1="234" y1="52" x2="266" y2="52" marker-end="url(#m3312)"/><g class="node" tabindex="0"><title>Mobile client I built</title><rect class="hl" x="268" y="20" width="224" height="64" rx="10"/><text x="380" y="48" text-anchor="middle">iOS app</text><text class="small" x="380" y="67" text-anchor="middle">Swift</text></g><line x1="492" y1="52" x2="524" y2="52" marker-end="url(#m3312)"/><g class="node" tabindex="0"><title>Existing VPN network</title><rect x="526" y="20" width="224" height="64" rx="10"/><text x="638" y="48" text-anchor="middle">VPN service</text><text class="small" x="638" y="67" text-anchor="middle">WiTopia</text></g></svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>A consumer VPN needed polished native apps on Apple platforms.</p></div><div><h4>Decisions</h4><ul><li>Built the macOS and iOS app frontends in Swift</li><li>Worked alongside teammates on the Android app</li></ul></div><div><h4>Outcome</h4><ul><li>personalVPN reviewed by PCWorld (2021)</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="swift">Swift</button><button class="chip" data-tech="macos">macOS</button><button class="chip" data-tech="ios">iOS</button></div></div></details>
+<details class="case" id="greek" data-domain="travel" data-tech="ruby on rails elasticsearch mysql react.js next.js">
+<summary><span class="tag">Travel</span><div><h3>Full-stack travel platform with search at its core</h3><p class="meta">mygreek-villa.com · Software Engineer, Evatix</p></div><span class="chev">›</span></summary>
+<div class="body"><div class="diagram"><svg viewBox="0 0 760 104" role="img" aria-label="Frontend to Rails API to Search to Database"><defs><marker id="m144" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs><g class="node" tabindex="0"><title>Guest-facing UI</title><rect x="10" y="20" width="160" height="64" rx="10"/><text x="90" y="48" text-anchor="middle">Frontend</text><text class="small" x="90" y="67" text-anchor="middle">React.js · Next.js</text></g><line x1="170" y1="52" x2="202" y2="52" marker-end="url(#m144)"/><g class="node" tabindex="0"><title>Application backend</title><rect class="hl" x="204" y="20" width="160" height="64" rx="10"/><text x="283" y="48" text-anchor="middle">Rails API</text><text class="small" x="283" y="67" text-anchor="middle">Ruby on Rails</text></g><line x1="363" y1="52" x2="395" y2="52" marker-end="url(#m144)"/><g class="node" tabindex="0"><title>Search and discovery</title><rect class="hl" x="397" y="20" width="160" height="64" rx="10"/><text x="477" y="48" text-anchor="middle">Search</text><text class="small" x="477" y="67" text-anchor="middle">Elasticsearch</text></g><line x1="556" y1="52" x2="588" y2="52" marker-end="url(#m144)"/><g class="node" tabindex="0"><title>Optimised queries</title><rect x="590" y="20" width="160" height="64" rx="10"/><text x="670" y="48" text-anchor="middle">Database</text><text class="small" x="670" y="67" text-anchor="middle">MySQL</text></g></svg></div><p class="hint">Hover or tap a box for detail.</p>
+<div class="cols"><div><h4>Problem</h4><p>Guests needed fast search and discovery across a large, growing inventory of villas and rooms.</p></div><div><h4>Decisions</h4><ul><li>Ruby on Rails backend</li><li>Elasticsearch for search and discovery</li><li>MySQL query optimisation</li><li>React.js and Next.js frontend</li></ul></div><div><h4>Outcome</h4><ul><li>10,000+ rooms and 2,500+ properties across 50+ destinations</li></ul></div></div>
+<div class="chips"><button class="chip" data-tech="ruby on rails">Ruby on Rails</button><button class="chip" data-tech="elasticsearch">Elasticsearch</button><button class="chip" data-tech="mysql">MySQL</button><button class="chip" data-tech="react.js">React.js</button><button class="chip" data-tech="next.js">Next.js</button></div></div></details>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="sub">Full CV available <a href="mailto:shafi.shaikat@gmail.com?subject=CV%20request">on request</a>.</p>
+  <ul class="timeline">
+    <li><span class="when">May 2025 to now</span><div><b>Lead Engineer · Aleph Labs Malaysia</b><p>Client work for a trading platform, a telco and a financial institution: mobile middleware, channel integration, e-commerce and data pipelines. Teams of around 5 engineers per engagement.</p></div></li>
+    <li><span class="when">2024 to 2025</span><div><b>Senior Software Engineer · Shohoz Group</b><p>Go and Java services at 10M+ daily requests; flight aggregator and rule engine; team of 3.</p></div></li>
+    <li><span class="when">2020 to 2024</span><div><b>Senior Software Engineer · Evatix</b><p>SecureMyEmail end to end (Go, Ember.js, desktop apps); WiTopia personalVPN macOS and iOS apps (Swift); Next.js and Strapi projects; team of 2.</p></div></li>
+    <li><span class="when">2015 to 2020</span><div><b>Software Engineer · Evatix</b><p>10+ backend and full-stack platforms, including mygreek-villa.com (10,000+ rooms) and Shopify merchant solutions.</p></div></li>
+  </ul>
+</section>
+
+<section id="press">
+  <h2>Products in the press</h2>
+  <p class="sub">Coverage of WiTopia's SecureMyEmail and personalVPN, which I built at Evatix.</p>
+  <div class="press">
+    <a href="https://www.fastcompany.com/90434654/this-upstart-service-takes-the-pain-out-of-seriously-private-email">Fast Company<small>SecureMyEmail feature, 2020</small></a>
+    <a href="https://www.pcmag.com/picks/the-best-email-encryption-services">PCMag<small>Best Email Encryption Services, 2025 and 2026</small></a>
+    <a href="https://www.techradar.com/reviews/securemyemail">TechRadar<small>SecureMyEmail review, 2025</small></a>
+    <a href="https://www.pcworld.com/article/407993/witopia-personalvpn-vpn-review.html">PCWorld<small>personalVPN review, 2021</small></a>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">Click a skill to see the case studies that use it.</p>
+  <div class="skillgrid"><div><h4>Backend</h4><div class="chips"><button class="chip" data-tech="go">Go</button><button class="chip" data-tech="java">Java</button><button class="chip" data-tech="spring boot">Spring Boot</button><button class="chip" data-tech="node.js">Node.js</button><button class="chip" data-tech="nestjs">NestJS</button><button class="chip" data-tech="express.js">Express.js</button><button class="chip" data-tech="typescript">TypeScript</button><button class="chip" data-tech="python">Python</button><button class="chip" data-tech="ruby on rails">Ruby on Rails</button><button class="chip" data-tech="rest">REST</button><button class="chip" data-tech="graphql">GraphQL</button><button class="chip" data-tech="microservices">Microservices</button></div></div><div><h4>Frontend and apps</h4><div class="chips"><button class="chip" data-tech="react.js">React.js</button><button class="chip" data-tech="next.js">Next.js</button><button class="chip" data-tech="angular">Angular</button><button class="chip" data-tech="ember.js">Ember.js</button><button class="chip" data-tech="swift">Swift</button><button class="chip" data-tech="strapi">Strapi</button><button class="chip" data-tech="html5">HTML5</button><button class="chip" data-tech="css3">CSS3</button></div></div><div><h4>Cloud and platform</h4><div class="chips"><button class="chip" data-tech="aws">AWS</button><button class="chip" data-tech="fargate">Fargate</button><button class="chip" data-tech="kubernetes">Kubernetes</button><button class="chip" data-tech="docker">Docker</button><button class="chip" data-tech="cloudformation">CloudFormation</button><button class="chip" data-tech="jenkins">Jenkins</button><button class="chip" data-tech="azure devops">Azure DevOps</button><button class="chip" data-tech="ci/cd">CI/CD</button></div></div><div><h4>Data and messaging</h4><div class="chips"><button class="chip" data-tech="postgresql">PostgreSQL</button><button class="chip" data-tech="mysql">MySQL</button><button class="chip" data-tech="mongodb">MongoDB</button><button class="chip" data-tech="redis">Redis</button><button class="chip" data-tech="valkey">Valkey</button><button class="chip" data-tech="elasticsearch">Elasticsearch</button><button class="chip" data-tech="kafka">Kafka</button><button class="chip" data-tech="rabbitmq">RabbitMQ</button><button class="chip" data-tech="fcm">FCM</button></div></div><div><h4>Security and quality</h4><div class="chips"><button class="chip" data-tech="authentication design">Authentication design</button><button class="chip" data-tech="jwt">JWT</button><button class="chip" data-tech="pgp">PGP</button><button class="chip" data-tech="sonarqube">SonarQube</button><button class="chip" data-tech="veracode">Veracode</button><button class="chip" data-tech="container scanning">Container scanning</button><button class="chip" data-tech="jmeter">JMeter</button><button class="chip" data-tech="unit testing">Unit testing</button></div></div><div><h4>Architecture and delivery</h4><div class="chips"><button class="chip" data-tech="solution architecture">Solution architecture</button><button class="chip" data-tech="system design">System design</button><button class="chip" data-tech="integration">Integration</button><button class="chip" data-tech="middleware">Middleware</button><button class="chip" data-tech="sap s/4hana">SAP S/4HANA</button><button class="chip" data-tech="cutover planning">Cutover planning</button><button class="chip" data-tech="rfcs">RFCs</button><button class="chip" data-tech="incident response">Incident response</button><button class="chip" data-tech="root cause analysis">Root cause analysis</button></div></div><div><h4>Commerce and CMS</h4><div class="chips"><button class="chip" data-tech="magento">Magento</button><button class="chip" data-tech="shopify">Shopify</button><button class="chip" data-tech="webflow">Webflow</button><button class="chip" data-tech="strapi">Strapi</button></div></div><div><h4>AI-assisted engineering</h4><div class="chips"><button class="chip" data-tech="claude">Claude</button><button class="chip" data-tech="claude code">Claude Code</button><button class="chip" data-tech="cursor">Cursor</button><button class="chip" data-tech="chatgpt">ChatGPT</button></div></div></div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">Open to Lead Engineer, Tech Lead and Solution Architect roles in Kuala Lumpur.</p>
+  <div class="cta"><a class="primary" href="mailto:shafi.shaikat@gmail.com">shafi.shaikat@gmail.com</a><a class="copy" data-copy="shafi.shaikat@gmail.com">Copy email</a><a href="https://www.linkedin.com/in/shafishaikat">LinkedIn</a><a href="mailto:shafi.shaikat@gmail.com?subject=CV%20request">Request CV</a></div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="y"></span> Md Shafiqul Haque Shaikat · Kuala Lumpur, Malaysia</div></footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+(function(){var r=document.documentElement,k='theme';
+try{var s=localStorage.getItem(k);if(s)r.setAttribute('data-theme',s)}catch(e){}
+document.getElementById('theme').addEventListener('click',function(){
+ var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+ var n=dark?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem(k,n)}catch(e){}});})();
+</script>
+<div class="progress" id="prog"></div><div id="tip" role="tooltip"></div>
+<script>
+(function(){
+var cases=[].slice.call(document.querySelectorAll('.case')),note=document.getElementById('filterNote');
+var fbtns=[].slice.call(document.querySelectorAll('.filters button'));
+function reset(){cases.forEach(function(c){c.classList.remove('hidden','match')});[].forEach.call(document.querySelectorAll('.chip.active'),function(x){x.classList.remove('active')});note.textContent=''}
+function setPressed(v){fbtns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filter===v?'true':'false')})}
+fbtns.forEach(function(b){b.addEventListener('click',function(){reset();setPressed(b.dataset.filter);var f=b.dataset.filter;
+ if(f!=='all')cases.forEach(function(c){if(c.dataset.domain.split(' ').indexOf(f)<0)c.classList.add('hidden')});});});
+document.addEventListener('click',function(e){var ch=e.target.closest('.chip');if(!ch)return;var t=ch.dataset.tech;reset();setPressed('');
+ var n=0;cases.forEach(function(c){if(c.dataset.tech.split(' ').concat(c.dataset.tech).some(function(x){return x===t||c.dataset.tech.indexOf(t)>-1})){c.classList.add('match');n++}else c.classList.add('hidden')});
+ [].forEach.call(document.querySelectorAll('.chip[data-tech="'+t+'"]'),function(x){x.classList.add('active')});
+ note.innerHTML=n?('Showing '+n+' case stud'+(n>1?'ies':'y')+' using <b>'+ch.textContent+'</b>. <button type="button" id="clr">Show all</button>'):('<b>'+ch.textContent+'</b> is in my toolkit but not in a case study here. The full CV is available on request. <button type="button" id="clr">Show all</button>');
+ if(n){cases.filter(function(c){return c.classList.contains('match')}).forEach(function(c,i){if(i===0)c.open=true});document.getElementById('work').scrollIntoView({behavior:'smooth'})}
+ document.getElementById('clr').onclick=function(){reset();setPressed('all')};});
+var tip=document.getElementById('tip');
+function show(g,x,y){var t=g.querySelector('title');if(!t)return;tip.textContent=t.textContent;tip.style.left=Math.min(x+12,innerWidth-250)+'px';tip.style.top=(y+14)+'px';tip.style.opacity=1}
+[].forEach.call(document.querySelectorAll('.diagram .node'),function(g){
+ g.addEventListener('mousemove',function(e){show(g,e.clientX,e.clientY)});g.addEventListener('mouseleave',function(){tip.style.opacity=0});
+ g.addEventListener('focus',function(){var r=g.getBoundingClientRect();show(g,r.left,r.bottom)});g.addEventListener('blur',function(){tip.style.opacity=0});
+ g.addEventListener('touchstart',function(){var r=g.getBoundingClientRect();show(g,r.left,r.bottom);setTimeout(function(){tip.style.opacity=0},2200)},{passive:true});});
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;var b=en.target,end=+b.dataset.count,suf=b.dataset.suffix||'',t0=null;io.unobserve(b);
+ function step(ts){t0=t0||ts;var p=Math.min((ts-t0)/900,1),v=Math.round(end*(1-Math.pow(1-p,3)));b.textContent=(end>=1000?v.toLocaleString('en'):v)+suf;if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})},{threshold:.6});
+ [].forEach.call(document.querySelectorAll('[data-count]'),function(b){io.observe(b)});}
+var prog=document.getElementById('prog');addEventListener('scroll',function(){var h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+[].forEach.call(document.querySelectorAll('[data-copy]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var v=a.dataset.copy;
+ (navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(function(){a.textContent='Copied'},function(){a.textContent=v});setTimeout(function(){a.textContent='Copy email'},1800)})});
+})();
+</script>
+</body>
+</html>
