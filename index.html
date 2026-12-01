@@ -36,7 +36,7 @@ h1{font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-.025em;margin
 .cta a{display:inline-block;margin:0 10px 10px 0;padding:10px 16px;border-radius:10px;border:1px solid var(--line);color:var(--fg);font-size:15px}
 .cta a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .cta a:hover{text-decoration:none;border-color:var(--accent)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:40px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:40px}
 .stat{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px 18px}
 .stat b{display:block;font-size:26px;letter-spacing:-.02em}
 .stat span{color:var(--muted);font-size:14px}
@@ -98,6 +98,12 @@ h2{font-size:26px;letter-spacing:-.02em;margin:0 0 8px}
 .progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:30}
 .copy{cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.principles div{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px}
+.principles b{display:block;font-size:16px;margin-bottom:6px}
+.principles p{margin:0;color:var(--muted);font-size:15px}
+.principles small{display:block;margin-top:10px;font:12px var(--mono);color:var(--accent)}
 footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 @media (max-width:640px){nav a:not(.keep){display:none}.timeline li{grid-template-columns:1fr;gap:2px}.case summary{flex-wrap:wrap;padding:18px}.case summary>div{flex:1 1 100%;order:2}.case .tag{order:1}.case .chev{order:1}.case .body{padding:0 18px 18px}.hero{padding:56px 0 40px}}
 </style>
@@ -105,7 +111,7 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);f
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top">Shafi Shaikat</a>
-  <div class="right"><nav><a href="#work">Case studies</a><a href="#experience">Experience</a><a href="#press">Press</a><a href="#skills">Skills</a><a class="keep" href="#contact">Contact</a></nav><button id="theme" aria-label="Toggle colour theme">Theme</button></div>
+  <div class="right"><nav><a href="#work">Case studies</a><a href="#principles">Approach</a><a href="#experience">Experience</a><a href="#press">Press</a><a href="#skills">Skills</a><a class="keep" href="#contact">Contact</a></nav><button id="theme" aria-label="Toggle colour theme">Theme</button></div>
 </div></header>
 
 <main class="wrap" id="top">
@@ -121,10 +127,11 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);f
     <a href="mailto:shafi.shaikat@gmail.com">Email</a>
   </div>
   <div class="stats">
-    <div class="stat"><b data-count="5">5</b><span>telco sales channels integrated, 3 go-lives</span></div>
-    <div class="stat"><b data-count="10" data-suffix="M+">10M+</b><span>daily requests on a Go aggregator</span></div>
-    <div class="stat"><b data-count="9" data-suffix="x">9x</b><span>search effectiveness, 40% revenue growth</span></div>
-    <div class="stat"><b data-count="1000" data-suffix="+">1,000+</b><span>production tickets resolved since 2025</span></div>
+    <div class="stat"><b data-count="5">5</b><span>sales channels integrated</span></div>
+    <div class="stat"><b data-count="3">3</b><span>production go&#8209;lives</span></div>
+    <div class="stat"><b data-count="10" data-suffix="M+">10M+</b><span>daily requests (Go)</span></div>
+    <div class="stat"><b data-count="9" data-suffix="x">9x</b><span>search effectiveness</span></div>
+    <div class="stat"><b data-count="1000" data-suffix="+">1,000+</b><span>production issues resolved</span></div>
   </div>
 </section>
 
@@ -209,6 +216,17 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);f
 <div class="body"><div class="diagram"><svg viewBox="0 0 760 104" role="img" aria-label="Frontend to Rails API to Search to Database"><defs><marker id="m144" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--muted);stroke:none"/></marker></defs><g class="node" tabindex="0"><title>Guest-facing UI</title><rect x="10" y="20" width="160" height="64" rx="10"/><text x="90" y="48" text-anchor="middle">Frontend</text><text class="small" x="90" y="67" text-anchor="middle">React.js · Next.js</text></g><line x1="170" y1="52" x2="202" y2="52" marker-end="url(#m144)"/><g class="node" tabindex="0"><title>Application backend</title><rect class="hl" x="204" y="20" width="160" height="64" rx="10"/><text x="283" y="48" text-anchor="middle">Rails API</text><text class="small" x="283" y="67" text-anchor="middle">Ruby on Rails</text></g><line x1="363" y1="52" x2="395" y2="52" marker-end="url(#m144)"/><g class="node" tabindex="0"><title>Search and discovery</title><rect class="hl" x="397" y="20" width="160" height="64" rx="10"/><text x="477" y="48" text-anchor="middle">Search</text><text class="small" x="477" y="67" text-anchor="middle">Elasticsearch</text></g><line x1="556" y1="52" x2="588" y2="52" marker-end="url(#m144)"/><g class="node" tabindex="0"><title>Optimised queries</title><rect x="590" y="20" width="160" height="64" rx="10"/><text x="670" y="48" text-anchor="middle">Database</text><text class="small" x="670" y="67" text-anchor="middle">MySQL</text></g></svg></div><p class="hint">Hover or tap a box for detail.</p>
 <div class="cols"><div><h4>Problem</h4><p>Guests needed fast search and discovery across a large, growing inventory of villas and rooms.</p></div><div><h4>Decisions</h4><ul><li>Ruby on Rails backend</li><li>Elasticsearch for search and discovery</li><li>MySQL query optimisation</li><li>React.js and Next.js frontend</li></ul></div><div><h4>Outcome</h4><ul><li>10,000+ rooms and 2,500+ properties across 50+ destinations</li></ul></div></div>
 <div class="chips"><button class="chip" data-tech="ruby on rails">Ruby on Rails</button><button class="chip" data-tech="elasticsearch">Elasticsearch</button><button class="chip" data-tech="mysql">MySQL</button><button class="chip" data-tech="react.js">React.js</button><button class="chip" data-tech="next.js">Next.js</button></div></div></details>
+</section>
+
+<section id="principles">
+  <h2>How I build</h2>
+  <p class="sub">Four habits behind the systems above.</p>
+  <div class="principles">
+    <div><b>Fail loudly, recover safely</b><p>Retries, reconciliation and audit trails, so a large data load is complete and provable.</p><small>Data pipeline</small></div>
+    <div><b>Never send twice</b><p>Idempotent, effectively-once delivery with deduplication, so retries and redeploys don't double-notify users.</p><small>Push notification service</small></div>
+    <div><b>Ship in stages</b><p>New controls go out behind feature flags with a progressive rollout.</p><small>Service-to-service auth</small></div>
+    <div><b>Rehearse the cutover</b><p>Dry runs and mock runs before go-live, so the overnight cutover holds no surprises.</p><small>Telco integration</small></div>
+  </div>
 </section>
 
 <section id="experience">
