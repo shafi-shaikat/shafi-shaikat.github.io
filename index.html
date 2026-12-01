@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md Shafiqul Haque Shaikat | Lead Engineer</title>
 <meta name="description" content="Lead Engineer in Kuala Lumpur. Backend architecture, authentication, integration middleware and high-traffic systems in Go, Java and Node.js on AWS and Kubernetes.">
@@ -11,121 +12,124 @@
 <meta property="og:url" content="https://shafi-shaikat.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{
-  --bg:#faf9f6;--fg:#1b1c1e;--muted:#5f6368;--line:#e3e1dc;--card:#ffffff;--accent:#0b6e4f;--accent-soft:#e3f1ec;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
-}
-[data-theme="dark"]{--bg:#121315;--fg:#e9e8e4;--muted:#a3a6ab;--line:#2a2c30;--card:#1a1c1f;--accent:#4cc79a;--accent-soft:#16302a}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121315;--fg:#e9e8e4;--muted:#a3a6ab;--line:#2a2c30;--card:#1a1c1f;--accent:#4cc79a;--accent-soft:#16302a}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
-header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+:root{--bg:#0d1110;--fg:#d5dbd5;--muted:#8a948d;--line:#2a332e;--card:#111715;--accent:#7ee787;--accent-soft:#16261b;--amber:#f2cc60;--blue:#79c0ff;
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;--sans:var(--mono)}
+[data-theme="light"]{--bg:#f6f5ef;--fg:#1d211f;--muted:#5d655f;--line:#d6d3c8;--card:#fbfaf6;--accent:#1a7f37;--accent-soft:#e4f1e6;--amber:#9a6700;--blue:#0550ae}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:14.5px/1.7 var(--mono);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+b,strong{color:var(--fg);font-weight:700}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px dashed var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:48px}
 .right{display:flex;align-items:center}
-.brand{font-weight:650;letter-spacing:-.01em;color:var(--fg)}
-nav a{color:var(--muted);margin-left:18px;font-size:14px}nav a:hover{color:var(--fg);text-decoration:none}
-#theme{margin-left:18px;background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:13px}
-.hero{padding:88px 0 56px}
-.eyebrow{font:500 13px/1 var(--mono);color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-.025em;margin:14px 0 18px;font-weight:700}
-.lede{font-size:19px;color:var(--muted);max-width:680px;margin:0 0 28px}
-.cta a{display:inline-block;margin:0 10px 10px 0;padding:10px 16px;border-radius:10px;border:1px solid var(--line);color:var(--fg);font-size:15px}
-.cta a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.cta a:hover{text-decoration:none;border-color:var(--accent)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:40px}
-.stat{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px 18px}
-.stat b{display:block;font-size:26px;letter-spacing:-.02em}
-.stat span{color:var(--muted);font-size:14px}
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-size:26px;letter-spacing:-.02em;margin:0 0 8px}
-.sub{color:var(--muted);margin:0 0 28px}
-.case{border:1px solid var(--line);background:var(--card);border-radius:16px;margin-bottom:18px;overflow:hidden}
-.case summary{list-style:none;cursor:pointer;padding:22px 24px;display:flex;gap:16px;align-items:flex-start}
+.brand{color:var(--accent);font-weight:700}.brand:hover{text-decoration:none}
+.brand::after{content:":~$";color:var(--muted);font-weight:400}
+nav a{color:var(--muted);margin-left:16px;font-size:13px;text-transform:lowercase}nav a::before{content:"./";color:var(--line)}
+nav a:hover{color:var(--accent);text-decoration:none}
+#theme{margin-left:16px;background:none;border:1px dashed var(--line);color:var(--muted);padding:3px 9px;cursor:pointer;font:12px var(--mono)}
+#theme:hover{color:var(--accent);border-color:var(--accent)}
+.ps1{color:var(--accent);font-weight:700}.cmd{color:var(--fg)}.cm{color:var(--muted);font-weight:400}
+.hero{padding:56px 0 40px}
+.line{margin:0;white-space:pre-wrap}
+.out{margin:4px 0 18px;padding-left:0}
+.hero h1{font-size:clamp(22px,3.4vw,30px);line-height:1.35;font-weight:700;margin:6px 0 10px;letter-spacing:-.01em}
+.hero h1 .cursor{display:inline-block;width:.55em;height:1.05em;background:var(--accent);vertical-align:-.15em;margin-left:4px;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{color:var(--muted);max-width:720px;margin:0 0 18px}
+.cta{margin-top:6px}
+.cta a{display:inline-block;margin:0 14px 10px 0;color:var(--blue)}
+.cta a::before{content:"[ ";color:var(--muted)}.cta a::after{content:" ]";color:var(--muted)}
+.cta a.primary{color:var(--accent);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px dashed var(--line);margin-top:8px}
+.stat{padding:12px 16px;border-right:1px dashed var(--line)}.stat:last-child{border-right:0}
+.stat b{display:block;font-size:22px;color:var(--amber)}.stat span{color:var(--muted);font-size:12.5px}
+section{padding:44px 0;border-top:1px dashed var(--line)}
+h2{font-size:15px;margin:0 0 4px;font-weight:400}
+.sub{color:var(--muted);margin:0 0 20px}.sub::before{content:"# "}
+.filters{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 14px}
+.filters button,.chip{font:13px var(--mono);border:0;background:none;color:var(--muted);cursor:pointer;padding:2px 4px}
+.filters button::before{content:"--"}
+.filters button[aria-pressed="true"],.chip.active{background:var(--accent);color:var(--bg)}
+.filters button:hover,.chip:hover{color:var(--accent)}.chip.active:hover{color:var(--bg)}
+#filterNote{color:var(--amber);font-size:13px;margin:0 0 14px;min-height:20px}
+#filterNote button{background:none;border:0;color:var(--blue);cursor:pointer;font:13px var(--mono);padding:0}
+.case{border:1px dashed var(--line);margin-bottom:12px;background:var(--card)}
+.case.hidden{display:none}.case.match{border-color:var(--accent)}
+.case summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;gap:12px;align-items:flex-start}
 .case summary::-webkit-details-marker{display:none}
-.case .tag{font:500 12px/1 var(--mono);color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:6px 8px;white-space:nowrap;margin-top:3px}
-.case h3{margin:0 0 4px;font-size:19px;letter-spacing:-.01em}
-.case .meta{color:var(--muted);font-size:14px;margin:0}
-.case .chev{margin-left:auto;color:var(--muted);transition:transform .2s}
-.case[open] .chev{transform:rotate(90deg)}
-.case .body{padding:0 24px 24px}
-.diagram{border:1px dashed var(--line);border-radius:12px;padding:12px;margin:4px 0 18px;overflow-x:auto}
+.case summary::before{content:"[+]";color:var(--accent);flex:none}
+.case[open] summary::before{content:"[-]"}
+.case .chev{display:none}
+.tag{font:12px var(--mono);color:var(--amber);text-transform:lowercase;white-space:nowrap;margin-top:2px;flex:none}
+.tag::before{content:"["}.tag::after{content:"]"}
+.case h3{margin:0;font-size:15px;font-weight:700}
+.case .meta,.meta{color:var(--muted);font-size:12.5px;margin:2px 0 0}
+.case .body{padding:0 18px 18px}
+.diagram{border:1px dashed var(--line);padding:10px;margin:4px 0 16px;overflow-x:auto;background:var(--bg)}
 .diagram svg{display:block;min-width:620px;width:100%;height:auto}
-.diagram text{fill:var(--fg);font:13px var(--sans)}
-.diagram .small{fill:var(--muted);font-size:11px}
-.diagram rect{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.diagram text{fill:var(--fg);font:11.5px var(--mono)}.diagram .small{fill:var(--muted);font-size:10px}
+.diagram rect{fill:var(--card);stroke:var(--line);stroke-width:1.2;rx:2px}
 .diagram rect.hl{fill:var(--accent-soft);stroke:var(--accent)}
-.diagram path,.diagram line{stroke:var(--muted);stroke-width:1.5;fill:none}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.cols h4{margin:0 0 6px;font-size:13px;font:600 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.cols ul{margin:0;padding-left:18px}.cols li{margin:4px 0}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.chip{font:12px/1 var(--mono);border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted)}
+.diagram path,.diagram line{stroke:var(--muted);stroke-width:1.2;fill:none}
+.diagram .node{cursor:help;outline:none}.diagram .node:hover rect,.diagram .node:focus rect{stroke:var(--accent);fill:var(--accent-soft)}
+.hint{color:var(--muted);font-size:12px;margin:-8px 0 12px}.hint::before{content:"# "}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.cols h4{margin:0 0 4px;font:700 12px var(--mono);color:var(--amber);text-transform:lowercase}
+.cols h4::before{content:"## "}
+.cols p{margin:0}.cols ul,.adr ul,.adr ol{margin:0;padding-left:0;list-style:none}
+.cols li,.adr li{margin:3px 0;padding-left:18px;position:relative}
+.cols li::before,.adr ul li::before{content:"-";position:absolute;left:4px;color:var(--accent)}
+.adr ol{counter-reset:o}.adr ol li{counter-increment:o}.adr ol li::before{content:counter(o)".";position:absolute;left:0;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:12px}
+.chip{padding:1px 3px}.chip::before{content:"#";color:var(--line)}
 .timeline{list-style:none;margin:0;padding:0}
-.timeline li{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.timeline li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line)}
 .timeline li:last-child{border-bottom:0}
-.when{color:var(--muted);font:13px/1.6 var(--mono)}
-.timeline b{font-size:16px}.timeline p{margin:4px 0 0;color:var(--muted)}
-.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.press a{display:block;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px;color:var(--fg)}
-.press a:hover{border-color:var(--accent);text-decoration:none}
-.press small{display:block;color:var(--muted);margin-top:6px}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.skills div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
-.skills h4{margin:0 0 8px;font-size:15px}.skills p{margin:0;color:var(--muted);font-size:15px}
-
-.name{font-size:15px;font-weight:600;margin:10px 0 0;color:var(--fg)}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
-.filters button,.chip{font:12px/1 var(--mono);border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:var(--muted);background:transparent;cursor:pointer}
-.filters button[aria-pressed="true"],.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
-.chip:hover,.filters button:hover{border-color:var(--accent);color:var(--fg)}
-.chip.active:hover{color:#fff}
-.case.hidden{display:none}
-.case.match{border-color:var(--accent)}
-.hint{color:var(--muted);font-size:12px;margin:-10px 0 14px}
-.diagram .node{cursor:help;outline:none}
-.diagram .node rect{transition:fill .15s,stroke .15s}
-.diagram .node:hover rect,.diagram .node:focus rect{stroke:var(--accent);fill:var(--accent-soft)}
-#tip{position:fixed;z-index:20;pointer-events:none;background:var(--fg);color:var(--bg);font-size:12px;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .12s;max-width:240px}
-.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.skillgrid>div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
-.skillgrid h4{margin:0 0 4px;font-size:15px}
-#filterNote{color:var(--muted);font-size:14px;margin:-8px 0 16px;min-height:20px}
-#filterNote button{background:none;border:0;color:var(--accent);cursor:pointer;font-size:14px;padding:0}
+.when{color:var(--amber);font-size:12.5px}.timeline p{margin:2px 0 0;color:var(--muted)}
+.press{display:flex;flex-direction:column;gap:6px}
+.press a{color:var(--blue)}.press a::before{content:"-> ";color:var(--accent)}
+.press small{color:var(--muted);margin-left:8px;font-size:12.5px}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 24px}
+.skillgrid h4{margin:0;font:700 13px var(--mono);color:var(--amber)}.skillgrid h4::after{content:":"}
+.skillgrid .chips{margin-top:4px}
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.principles div{border:1px dashed var(--line);padding:14px;background:var(--card)}
+.principles b{display:block;color:var(--accent);margin-bottom:4px}
+.principles p{margin:0;color:var(--muted);font-size:13.5px}
+.principles small{display:block;margin-top:8px;color:var(--amber);font-size:11.5px}.principles small::before{content:"used in: "}
+.adr{border:1px dashed var(--line);background:var(--card);padding:18px}
+.adr .k{font:700 12px var(--mono);color:var(--amber);margin:14px 0 4px}.adr .k::before{content:"## "}
+.adr h3{font-size:15px}.adr p{margin:0}
+#tip{position:fixed;z-index:20;pointer-events:none;background:var(--fg);color:var(--bg);font:12px var(--mono);padding:5px 8px;opacity:0;transition:opacity .12s;max-width:260px}
 .progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:30}
 .copy{cursor:pointer}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-
-.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.principles div{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px}
-.principles b{display:block;font-size:16px;margin-bottom:6px}
-.principles p{margin:0;color:var(--muted);font-size:15px}
-.principles small{display:block;margin-top:10px;font:12px var(--mono);color:var(--accent)}
-footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-@media (max-width:640px){nav a:not(.keep){display:none}.timeline li{grid-template-columns:1fr;gap:2px}.case summary{flex-wrap:wrap;padding:18px}.case summary>div{flex:1 1 100%;order:2}.case .tag{order:1}.case .chev{order:1}.case .body{padding:0 18px 18px}.hero{padding:56px 0 40px}}
+footer{padding:28px 0 56px;border-top:1px dashed var(--line);color:var(--muted);font-size:12.5px}
+footer::before{content:"";}
+@media (max-width:640px){nav a:not(.keep){display:none}.timeline li{grid-template-columns:1fr;gap:0}.stat{border-right:0;border-bottom:1px dashed var(--line)}.case summary{padding:12px}.case .body{padding:0 12px 12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="#top">Shafi Shaikat</a>
-  <div class="right"><nav><a href="#work">Case studies</a><a href="#principles">Approach</a><a href="#experience">Experience</a><a href="#press">Press</a><a href="#skills">Skills</a><a class="keep" href="#contact">Contact</a></nav><button id="theme" aria-label="Toggle colour theme">Theme</button></div>
+  <a class="brand" href="#top">shafi@kl</a>
+  <div class="right"><nav><a href="#work">Case studies</a><a href="#decisions">Decisions</a><a href="#principles">Approach</a><a href="#experience">Experience</a><a href="#press">Press</a><a href="#skills">Skills</a><a class="keep" href="#contact">Contact</a></nav><button id="theme" aria-label="Toggle colour theme">Theme</button></div>
 </div></header>
 
 <main class="wrap" id="top">
 <section class="hero" style="border-top:0">
-  <div class="eyebrow">Lead Engineer · Kuala Lumpur</div>
-  <p class="name">Md Shafiqul Haque Shaikat</p>
-  <h1>I design and run the backend systems that have to stay up.</h1>
-  <p class="lede">10+ years building authentication layers, integration middleware, notification platforms and high-traffic aggregators in Go, Java and Node.js on AWS and Kubernetes. Currently Lead Engineer at Aleph Labs Malaysia.</p>
+  <p class="line"><span class="ps1">shafi@kl:~$</span> <span class="cmd">whoami</span></p>
+  <div class="out"><b>Md Shafiqul Haque Shaikat</b><br><span class="cm">Lead Engineer · Kuala Lumpur · 10+ years · Go, Java, Node.js</span></div>
+  <p class="line"><span class="ps1">shafi@kl:~$</span> <span class="cmd">cat about.txt</span></p>
+  <h1>I design and run the backend systems that have to stay up.<span class="cursor" aria-hidden="true"></span></h1>
+  <p class="lede">Authentication layers, integration middleware, notification platforms and high-traffic aggregators in Go, Java and Node.js on AWS and Kubernetes. Currently Lead Engineer at Aleph Labs Malaysia.</p>
   <div class="cta">
     <a class="primary" href="mailto:shafi.shaikat@gmail.com?subject=CV%20request">Request CV</a>
-    <a href="https://www.linkedin.com/in/shafishaikat">LinkedIn</a>
-    <a href="https://github.com/shafi-shaikat">GitHub</a>
+    <a href="https://www.linkedin.com/in/shafishaikat" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://github.com/shafi-shaikat" target="_blank" rel="noopener noreferrer">GitHub</a>
     <a href="mailto:shafi.shaikat@gmail.com">Email</a>
   </div>
+  <p class="line" style="margin-top:18px"><span class="ps1">shafi@kl:~$</span> <span class="cmd">cat stats</span></p>
   <div class="stats">
     <div class="stat"><b data-count="5">5</b><span>sales channels integrated</span></div>
     <div class="stat"><b data-count="3">3</b><span>production go&#8209;lives</span></div>
@@ -136,10 +140,10 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);f
 </section>
 
 <section id="work">
-  <h2>Case studies</h2>
+  <h2><span class="ps1">$</span> ls work/ <span class="cm"># case studies</span></h2>
   <p class="sub">Eight projects across trading, telecom, travel, data and privacy. Client work is anonymised and shown as high-level designs only, without internal names, endpoints or code.</p>
   <div class="filters" role="group" aria-label="Filter case studies">
-    <button data-filter="all" aria-pressed="true">All</button><button data-filter="fintech">Trading</button><button data-filter="telecom">Telecom</button><button data-filter="travel">Travel</button><button data-filter="security">Security and privacy</button><button data-filter="data">Data</button>
+    <button data-filter="all" aria-pressed="true">all</button><button data-filter="fintech">trading</button><button data-filter="telecom">telecom</button><button data-filter="travel">travel</button><button data-filter="security">security</button><button data-filter="data">data</button>
   </div>
   <p id="filterNote" aria-live="polite"></p>
 <details class="case" id="trading-mobile" data-domain="fintech security" data-tech="node.js nestjs typescript kubernetes valkey fcm jenkins sonarqube veracode jmeter" open>
@@ -218,8 +222,36 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);f
 <div class="chips"><button class="chip" data-tech="ruby on rails">Ruby on Rails</button><button class="chip" data-tech="elasticsearch">Elasticsearch</button><button class="chip" data-tech="mysql">MySQL</button><button class="chip" data-tech="react.js">React.js</button><button class="chip" data-tech="next.js">Next.js</button></div></div></details>
 </section>
 
+<section id="decisions">
+  <h2><span class="ps1">$</span> cat decisions/001.md <span class="cm"># decision records</span></h2>
+  <p class="sub">How I make architecture calls: context, options, decision and consequences. Anonymised.</p>
+  <article class="adr">
+    <span class="tag">ADR 001 · Accepted</span>
+    <h3 style="margin-top:8px">Biometric login with rotating refresh tokens, not stored credentials</h3>
+    <p class="meta">Trading company investing app · Lead Engineer, Aleph Labs</p>
+    <div class="k">Context</div>
+    <p>The app needed biometric login and a new rule: one active session per user across web and mobile. Any design had to keep a password fallback and work with the existing user service.</p>
+    <div class="k">Options considered</div>
+    <ol>
+      <li><b>Store credentials on the device</b> and replay them after a biometric check. Simple, but a compromised device exposes the password.</li>
+      <li><b>Biometric check unlocks a refresh token</b> held in secure device storage, which issues short-lived access tokens.</li>
+      <li><b>A separate device-bound biometric token</b> outside the normal session flow.</li>
+      <li><b>Fetch a refresh token</b> using user ID, device ID and a device public key.</li>
+    </ol>
+    <div class="k">Decision</div>
+    <p>Option 2. Password login stays as the fallback, and the backend separates device management from session management.</p>
+    <div class="k">Consequences</div>
+    <ul>
+      <li>No password stored on the device; sessions revocable centrally; a standard, auditable token pattern.</li>
+      <li>One session model for web and mobile, which made the single-session rule enforceable.</li>
+      <li>Trade-off: the user service needed changes (a platform flag on logins, separate device handling), so it was not a middleware-only change.</li>
+      <li>Trade-off: more refresh calls, and the app must tell a normal expiry apart from being signed out by a login elsewhere.</li>
+    </ul>
+  </article>
+</section>
+
 <section id="principles">
-  <h2>How I build</h2>
+  <h2><span class="ps1">$</span> cat principles.txt <span class="cm"># how I build</span></h2>
   <p class="sub">Four habits behind the systems above.</p>
   <div class="principles">
     <div><b>Fail loudly, recover safely</b><p>Retries, reconciliation and audit trails, so a large data load is complete and provable.</p><small>Data pipeline</small></div>
@@ -230,7 +262,7 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);f
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
+  <h2><span class="ps1">$</span> git log --career <span class="cm"># experience</span></h2>
   <p class="sub">Full CV available <a href="mailto:shafi.shaikat@gmail.com?subject=CV%20request">on request</a>.</p>
   <ul class="timeline">
     <li><span class="when">May 2025 to now</span><div><b>Lead Engineer · Aleph Labs Malaysia</b><p>Client work for a trading platform, a telco and a financial institution: mobile middleware, channel integration, e-commerce and data pipelines. Teams of around 5 engineers per engagement.</p></div></li>
@@ -241,36 +273,36 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--muted);f
 </section>
 
 <section id="press">
-  <h2>Products in the press</h2>
+  <h2><span class="ps1">$</span> ls press/ <span class="cm"># products in the press</span></h2>
   <p class="sub">Coverage of WiTopia's SecureMyEmail and personalVPN, which I built at Evatix.</p>
   <div class="press">
-    <a href="https://www.fastcompany.com/90434654/this-upstart-service-takes-the-pain-out-of-seriously-private-email">Fast Company<small>SecureMyEmail feature, 2020</small></a>
-    <a href="https://www.pcmag.com/picks/the-best-email-encryption-services">PCMag<small>Best Email Encryption Services, 2025 and 2026</small></a>
-    <a href="https://www.techradar.com/reviews/securemyemail">TechRadar<small>SecureMyEmail review, 2025</small></a>
-    <a href="https://www.pcworld.com/article/407993/witopia-personalvpn-vpn-review.html">PCWorld<small>personalVPN review, 2021</small></a>
+    <a href="https://www.fastcompany.com/90434654/this-upstart-service-takes-the-pain-out-of-seriously-private-email" target="_blank" rel="noopener noreferrer">Fast Company<small>SecureMyEmail feature, 2020</small></a>
+    <a href="https://www.pcmag.com/picks/the-best-email-encryption-services" target="_blank" rel="noopener noreferrer">PCMag<small>Best Email Encryption Services, 2025 and 2026</small></a>
+    <a href="https://www.techradar.com/reviews/securemyemail" target="_blank" rel="noopener noreferrer">TechRadar<small>SecureMyEmail review, 2025</small></a>
+    <a href="https://www.pcworld.com/article/407993/witopia-personalvpn-vpn-review.html" target="_blank" rel="noopener noreferrer">PCWorld<small>personalVPN review, 2021</small></a>
   </div>
 </section>
 
 <section id="skills">
-  <h2>Skills</h2>
+  <h2><span class="ps1">$</span> ls skills/ <span class="cm"># skills</span></h2>
   <p class="sub">Click a skill to see the case studies that use it.</p>
   <div class="skillgrid"><div><h4>Backend</h4><div class="chips"><button class="chip" data-tech="go">Go</button><button class="chip" data-tech="java">Java</button><button class="chip" data-tech="spring boot">Spring Boot</button><button class="chip" data-tech="node.js">Node.js</button><button class="chip" data-tech="nestjs">NestJS</button><button class="chip" data-tech="express.js">Express.js</button><button class="chip" data-tech="typescript">TypeScript</button><button class="chip" data-tech="python">Python</button><button class="chip" data-tech="ruby on rails">Ruby on Rails</button><button class="chip" data-tech="rest">REST</button><button class="chip" data-tech="graphql">GraphQL</button><button class="chip" data-tech="microservices">Microservices</button></div></div><div><h4>Frontend and apps</h4><div class="chips"><button class="chip" data-tech="react.js">React.js</button><button class="chip" data-tech="next.js">Next.js</button><button class="chip" data-tech="angular">Angular</button><button class="chip" data-tech="ember.js">Ember.js</button><button class="chip" data-tech="swift">Swift</button><button class="chip" data-tech="strapi">Strapi</button><button class="chip" data-tech="html5">HTML5</button><button class="chip" data-tech="css3">CSS3</button></div></div><div><h4>Cloud and platform</h4><div class="chips"><button class="chip" data-tech="aws">AWS</button><button class="chip" data-tech="fargate">Fargate</button><button class="chip" data-tech="kubernetes">Kubernetes</button><button class="chip" data-tech="docker">Docker</button><button class="chip" data-tech="cloudformation">CloudFormation</button><button class="chip" data-tech="jenkins">Jenkins</button><button class="chip" data-tech="azure devops">Azure DevOps</button><button class="chip" data-tech="ci/cd">CI/CD</button></div></div><div><h4>Data and messaging</h4><div class="chips"><button class="chip" data-tech="postgresql">PostgreSQL</button><button class="chip" data-tech="mysql">MySQL</button><button class="chip" data-tech="mongodb">MongoDB</button><button class="chip" data-tech="redis">Redis</button><button class="chip" data-tech="valkey">Valkey</button><button class="chip" data-tech="elasticsearch">Elasticsearch</button><button class="chip" data-tech="kafka">Kafka</button><button class="chip" data-tech="rabbitmq">RabbitMQ</button><button class="chip" data-tech="fcm">FCM</button></div></div><div><h4>Security and quality</h4><div class="chips"><button class="chip" data-tech="authentication design">Authentication design</button><button class="chip" data-tech="jwt">JWT</button><button class="chip" data-tech="pgp">PGP</button><button class="chip" data-tech="sonarqube">SonarQube</button><button class="chip" data-tech="veracode">Veracode</button><button class="chip" data-tech="container scanning">Container scanning</button><button class="chip" data-tech="jmeter">JMeter</button><button class="chip" data-tech="unit testing">Unit testing</button></div></div><div><h4>Architecture and delivery</h4><div class="chips"><button class="chip" data-tech="solution architecture">Solution architecture</button><button class="chip" data-tech="system design">System design</button><button class="chip" data-tech="integration">Integration</button><button class="chip" data-tech="middleware">Middleware</button><button class="chip" data-tech="sap s/4hana">SAP S/4HANA</button><button class="chip" data-tech="cutover planning">Cutover planning</button><button class="chip" data-tech="rfcs">RFCs</button><button class="chip" data-tech="incident response">Incident response</button><button class="chip" data-tech="root cause analysis">Root cause analysis</button></div></div><div><h4>Commerce and CMS</h4><div class="chips"><button class="chip" data-tech="magento">Magento</button><button class="chip" data-tech="shopify">Shopify</button><button class="chip" data-tech="webflow">Webflow</button><button class="chip" data-tech="strapi">Strapi</button></div></div><div><h4>AI-assisted engineering</h4><div class="chips"><button class="chip" data-tech="claude">Claude</button><button class="chip" data-tech="claude code">Claude Code</button><button class="chip" data-tech="cursor">Cursor</button><button class="chip" data-tech="chatgpt">ChatGPT</button></div></div></div>
 </section>
 
 <section id="contact">
-  <h2>Contact</h2>
+  <h2><span class="ps1">$</span> ./contact.sh <span class="cm"># contact</span></h2>
   <p class="sub">Open to Lead Engineer, Tech Lead and Solution Architect roles in Kuala Lumpur.</p>
-  <div class="cta"><a class="primary" href="mailto:shafi.shaikat@gmail.com">shafi.shaikat@gmail.com</a><a class="copy" data-copy="shafi.shaikat@gmail.com">Copy email</a><a href="https://www.linkedin.com/in/shafishaikat">LinkedIn</a><a href="mailto:shafi.shaikat@gmail.com?subject=CV%20request">Request CV</a></div>
+  <div class="cta"><a class="primary" href="mailto:shafi.shaikat@gmail.com">shafi.shaikat@gmail.com</a><a class="copy" data-copy="shafi.shaikat@gmail.com">Copy email</a><a href="https://www.linkedin.com/in/shafishaikat" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:shafi.shaikat@gmail.com?subject=CV%20request">Request CV</a></div>
 </section>
 </main>
 
-<footer><div class="wrap">© <span id="y"></span> Md Shafiqul Haque Shaikat · Kuala Lumpur, Malaysia</div></footer>
+<footer><div class="wrap"><span class="ps1">shafi@kl:~$</span> exit<br>© <span id="y"></span> Md Shafiqul Haque Shaikat · Kuala Lumpur, Malaysia</div></footer>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 (function(){var r=document.documentElement,k='theme';
 try{var s=localStorage.getItem(k);if(s)r.setAttribute('data-theme',s)}catch(e){}
 document.getElementById('theme').addEventListener('click',function(){
- var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+ var dark=r.getAttribute('data-theme')!=='light';
  var n=dark?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem(k,n)}catch(e){}});})();
 </script>
 <div class="progress" id="prog"></div><div id="tip" role="tooltip"></div>
